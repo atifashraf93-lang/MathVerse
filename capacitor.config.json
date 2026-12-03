@@ -1,0 +1,9 @@
+{
+  "appId": "pk.smaa.mathverse",
+  "appName": "MathVerse",
+  "webDir": "www",
+  "backgroundColor": "#14163A",
+  "android": {
+    "allowMixedContent": false
+  }
+}
